@@ -1,0 +1,46 @@
+//you shouldn't be here
+
+const portPassword = 'nestofgoldeneggs';
+const friendsPassword = 'opa20';
+const herPassword = 'dragonangel17';
+const interPassword = 'hurt';
+const interUser = '11-9-22';
+const vaultPassword = '196820171814';
+
+const form = document.querySelector('#frontpage-form2');
+
+if (form) {
+    form.addEventListener('submit', function(event) {
+        // Immediately stops the page from reloading
+        event.preventDefault();
+
+        const interVal = document.querySelector('#inter')?.value;
+        const userVal = document.querySelector('#user')?.value;
+        const herVal = document.querySelector('#her')?.value;
+        const friendsVal = document.querySelector('#friends')?.value;
+        const portVal = document.querySelector('#port')?.value;
+        const vaultVal = document.querySelector('#vault')?.value;
+
+        if (interVal === interPassword && userVal === interUser) {
+            alert('You have seen far too much.');
+            window.location.assign('inter.html');
+        } 
+        else if (herVal === herPassword) {
+            alert('Darker and Darker');
+            window.location.assign('HER2.html');
+        } 
+        else if (friendsVal === friendsPassword) {
+            alert('Please, get out.');
+            window.location.assign('friends2.html');
+        } 
+        else if (portVal === portPassword) {
+            alert('No going back');
+            window.location.assign('portfolio2.html');
+        } 
+        else if (vaultVal === vaultPassword) {
+            alert('Into the Vault');
+            window.location.assign('innervault.html');
+        }
+    });
+}
+

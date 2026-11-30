@@ -30,6 +30,22 @@ audio {
   transform: scale(0.5);
 }
 
+form{
+  position: relative;
+  left: 45vw;
+}
+
+.frontpage-form1 {
+  position: relative;
+  left: 45vw;
+
+}
+.frontpage-form2 {
+  position: relative;
+  left: 45vw;
+
+} 
+
 .hidden {
     display: none;
   }

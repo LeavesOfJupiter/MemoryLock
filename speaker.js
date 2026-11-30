@@ -12,6 +12,8 @@ await delay(1000);
 console.log ("Let's begin... I think this is an old memory vault. Something I must have locked up years ago.")
 await delay (1000);
 console.log ("I think you should look around. Some hidden memories might be our clue to getting into this vault and maybe out of this dark and dingy area.")
+await delay (1000);
+console.log ("oh and... maybe save your passwords. You're gonna have to retype them. A lot")
   }
 
   runExample();
