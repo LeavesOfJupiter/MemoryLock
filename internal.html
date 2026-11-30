@@ -11,12 +11,16 @@
     <header>
       <h1></h1>  
     </header>
-<h3 style="text-align: center;"> Please Input A Password</h3>
+<h3 style="text-align: center;"> Please Input A Date in DD-MM-YY format and a Password</h3>
 <!-- what did she do to you, when you put it politely? -->
  <!-- and for the user, what date was it?-->
-
+ <form id="frontpage-form2" onsubmit="return enterPassword()">
+  <label for="password">DATE </label>
+  <input type="text" name="user" id="user" required>
+</form>
 
   <form id="frontpage-form2" onsubmit="return enterPassword()">
+    <label for="password">PASS </label>
       <input type="password" name="password" id="inter" required>
   </form>
   <script src="fakepass.js"></script>
