@@ -4,7 +4,7 @@ const portPassword = 'nestofgoldeneggs';
 const friendsPassword = 'opa20';
 const herPassword = 'dragonangel17';
 const interPassword = 'hurt';
-const interUser = '11-9-22';
+const interUser = '11-09-22';
 const vaultPassword = '196820171814';
 
 const form = document.querySelector('#frontpage-form2');
@@ -23,7 +23,7 @@ if (form) {
 
         if (interVal === interPassword && userVal === interUser) {
             alert('You have seen far too much.');
-            window.location.assign('inter.html');
+            window.location.assign('internal2.html');
         } 
         else if (herVal === herPassword) {
             alert('Darker and Darker');
@@ -31,7 +31,7 @@ if (form) {
         } 
         else if (friendsVal === friendsPassword) {
             alert('Please, get out.');
-            window.location.assign('friends2.html');
+            window.location.assign('oldfriends2.html');
         } 
         else if (portVal === portPassword) {
             alert('No going back');
