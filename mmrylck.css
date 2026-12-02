@@ -3,7 +3,8 @@
     background-color: black;
     color: white;
     font-family: 'Courier New', Courier, monospace;
-    cursor: url(images/eyeconclose.png), default;
+    /* cursor: url(images/eyeconclose.png), default; */
+    cursor: pointer
   }
 
   a:link {
