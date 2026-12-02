@@ -9,6 +9,7 @@ const vaultPassword = '196820171814';
 
 const form = document.querySelector('#frontpage-form2');
 
+
 if (form) {
     form.addEventListener('submit', function(event) {
         // Immediately stops the page from reloading
