@@ -4,7 +4,7 @@
     color: white;
     font-family: 'Courier New', Courier, monospace;
     /* cursor: url(images/eyeconclose.png), default; */
-    cursor: pointer
+    cursor: url(images/eyeconclose.png), default;
   }
 
   a:link {
