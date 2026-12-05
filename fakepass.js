@@ -23,11 +23,11 @@ if (form) {
         const vaultVal = document.querySelector('#vault')?.value;
 
         if (interVal === interPassword && userVal === interUser) {
-            alert('You have seen far too much.');
+            alert('You have seen far too much. Why bother');
             window.location.assign('internal2.html');
         } 
         else if (herVal === herPassword) {
-            alert('Darker and Darker');
+            alert('No please this is the worst part. Please.');
             window.location.assign('HER2.html');
         } 
         else if (friendsVal === friendsPassword) {
