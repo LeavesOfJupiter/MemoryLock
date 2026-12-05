@@ -1,4 +1,5 @@
 //you shouldn't be here
+//jk. Breaking the art for a second these passwords aren't easy. If you gotta use them here, use them.
 
 const portPassword = 'nestofgoldeneggs';
 const friendsPassword = 'opa20';
@@ -12,7 +13,7 @@ const form = document.querySelector('#frontpage-form2');
 
 if (form) {
     form.addEventListener('submit', function(event) {
-        // Immediately stops the page from reloading
+        // stop reload
         event.preventDefault();
 
         const interVal = document.querySelector('#inter')?.value;
