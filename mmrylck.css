@@ -54,13 +54,34 @@ form{
   h1 {
     text-align: center;
   }
-
-.card:hover {
-    background-image: url('images/birthday/confetti1.gif');
-} 
-.card2:hover{
-  background-image: url('images/birthday/confetti2.gif');
+.card{
+  position: relative;
+  display: inline-block;
 }
+
+.card2{
+  position: relative;
+  display: inline-block;
+}
+
+.card img{
+  display: block;
+  width: 20rem;
+}
+
+.card:after {
+  content: "";
+  position: absolute;
+  inset: 0; /* Shorthand for top: 0; right: 0; bottom: 0; left: 0; */
+  background: url("images/birthday/confetti1.gif") center / cover no-repeat;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+} 
+
+.card:hover::after{
+  opacity: 1;
+}
+
 
 .fadein {
     animation: fadeinbg 2s;
