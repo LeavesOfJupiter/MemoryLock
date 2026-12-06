@@ -9,4 +9,4 @@ setInterval(() => {
   
   el.textContent = nextWord;
   el.setAttribute("data-text", nextWord);
-}, 100); // Changes word every .1 seconds
+}, 100);

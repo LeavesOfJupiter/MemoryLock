@@ -1,4 +1,4 @@
-// this gives the player three hints per page. 
+// this gives the player three hints per first page. 
 
 function delay(ms) {
     return new Promise(resolve => setTimeout(resolve, ms));
