@@ -13,8 +13,7 @@ const form = document.querySelector('#frontpage-form2');
 
 if (form) {
     form.addEventListener('submit', function(event) {
-        // stop reload
-        event.preventDefault();
+        event.preventDefault(); //no page reload
 
         const interVal = document.querySelector('#inter')?.value;
         const userVal = document.querySelector('#user')?.value;
